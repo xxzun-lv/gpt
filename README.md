@@ -91,5 +91,5 @@ ChatGPT Plus / Pro 订阅充值，24 小时自助下单。
 - QQ 群号：**857312767**
 - 加群方式：在 QQ 中搜索群号，或扫描下方二维码加入群聊。
 
-<img width="1541" height="2740" alt="052e4371f039e745f410602427294935" src="https://github.com/user-attachments/assets/acf20882-3c9b-42dd-97ec-d75c4b7d78d5" />
+<img src="assets/qrcode_1797939032678.jpg" alt="QQ 交流、售后与福利群二维码，群号 857312767" width="360">
 
