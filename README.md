@@ -77,7 +77,7 @@ ChatGPT Plus / Pro 订阅充值，24 小时自助下单。
 
 ## 网站预览
 
-[![ProdClub 网站预览](assets/prodclub-homepage.jpg "上传预览图")](https://prodclub.ai/r/U4F658)
+[![ProdClub 网站预览](ProClub.png "上传预览图")](https://prodclub.ai/r/U4F658)
 
 ## 客服联系
 
